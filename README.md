@@ -1,84 +1,60 @@
-Project Title:
-Analysis of Crop Yield Fertilizer, and Farm Practices.
+Agritech Portfolio Project: Farm Yield Analysis (150 Farms)
 
-Project Description:
-This project demonstrates a basic AgriTech data analysis workflow using simulated farm-level data.
-The dataset represents 150 farms with information on crop type, farm area, fertilizer type, irrigation method, and yield per hectare.
-The objective is to clean the data, analyze relationships between farming practices and yield, and visualize key patterns that can support data-driven agricultural decision-making.
+INTRODUCTION:
+This project analyzes simulated farm-level agricultural data to understand how Crop type and Fertilizer choice influence Yield per hectare.
+It is designed as an entry-level agritech data analytics portfolio project, demonstrating data cleaning, analysis, visualization, and project structuring using Python.
+
 
 Project Objectives:
-The objectives of this project are to:
-- Generate and organize farm-level agricultural data
-- Clean and prepare the data for analysis
-- Analyze the relationship between fertilizer type and crop yield
-- Compare average yield across different crops
-- Visualize results using charts for easy interpretation
+The main goals of this project are to:
+- Clean and organize raw agricultural farm data
+- Analyze the relationship between Fertilizer type and Crop yield.
+- Compare average yields across different Crop types
+- Produce clear summaries and visualizations to support data-driven agricultural decisions
+
+Dataset Description:
+The dataset represents 150 farms, with each farm containing the following attributes:
+- Farm ID:  Unique identifier for each farm
+- Crop Type of crop grown (e.g., maize, rice, sugarcane)
+- Farm Area (ha) : Size of the farm in hectares
+- Fertilizer Type: Fertilizer applied (e.g., NPK, organic)
+- Irrigation Method: Type of irrigation used
+- Yield (tons per hectare): Crop yield outcome
+The data was synthetically generated to simulate real-world agricultural scenarios for learning.
 
 
-Tools & Technologies Used:
+Tools and Technologies Used
 - Python
-- Pandas (data manipulation and analysis)
-- NumPy (numerical operations)
-- Matplotlib (data visualization)
-- VS Code (development environment)
+- Pandas – data cleaning and analysis
+- NumPy – numerical operations
+- Matplotlib– data visualization
+- VS Code – development environment
+- Git & GitHub – version control and project hosting
 
 
-Project Structure:
-AgriTech-Portfolio-Project/
-│
-├── data/
-│   ├── farm_data_raw.csv
-│   └── farm_data_cleaned.csv
-│
-├── outputs/
-│   ├── crop_yield_summary.csv
-│   └── fertilizer_yield_summary.csv
-│
-├── plots/
-│   ├── crop_vs_yield.pn
-│   └── fertilizer_vs_yield.png
-│
-├── scripts/
-│   └── analysis.py
-│
-└── README.md
-
-
-Data Description:
-The dataset represents 150 farms. Each record contains:
-- Farm ID
-- Crop type (e.g., maize, rice, sorghum)
-- Farm size (hectares)
-- Fertilizer type (e.g., NPK, organic)
-- Irrigation method (e.g., furrow, drip, sprinkler)
-- Yield per hectare (tons/ha)
-
-The data was simulated to demonstrate analytical workflows and does not represent real farms.
-
-
-Key Analysis Performed:
-- Data cleaning to ensure consistency and usability
-- Calculation of average yield by fertilizer type
-- Comparison of average yield across different crops
-- Generation of summary tables for decision support
-- Visualization of results using bar charts
-
+Data Analysis Summary:
+The analysis focused on understanding how different agricultural decisions affect yield:
+- Average yield per hectare was calculated for each Crop type
+- Average yield per hectare was also calculated for each Fertilizer type
+- Results were summarized into CSV files for easy reuse
+- Bar charts were generated to visually compare performance across categories
 
 Key Insights:
-- Certain fertilizer types showed higher average yields compared to others
-- Crop type had a noticeable influence on yield per hectare
-- Visualizations made it easier to identify performance differences across farming practices
+- Certain crops showed consistently higher average yields per hectare than others
+- Fertilizer choice had a noticeable impact on yield outcomes
+- Visual comparisons make it easier to identify high-performing crop–fertilizer combinations
+- Such analysis can support  better agronomic planning and input optimization
 
+Who This Project Is For
+This project is relevant to:
+- Agritech professionals
+- Agricultural researchers and students
+- GIS and environmental analysts working with farm data
+- Data analysts exploring applied data science in agriculture
+- Anyone interested in data-driven agricultural decision-making
 
-How to Run:
-1. Clone the repository
-2. Open the project folder in VS Code
-3. Run the script located in scripts/analysis.py
-4. Generated outputs and plots will be saved automatically
-
-
-
-This project is part of my AgriTech learning journey and demonstrates my ability to organize data, perform basic agricultural analysis, and communicate results clearly using Python.
-
-Markdown
-![Crop Vs Yield](plots/Crop_Vs_Yield.png)
+Future Improvements;
+- Incorporate real-world farm datasets
+- Add time-series yield analysis
+- Extend analysis to include weather and soil data
+- Build an interactive dashboard for visualization
